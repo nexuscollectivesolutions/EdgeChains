@@ -1,0 +1,22 @@
+{
+    "name": "qdrant-vector-search",
+    "version": "1.0.0",
+    "description": "Semantic search over documents stored in the Qdrant vector database, using the EdgeChains Qdrant client (no Qdrant SDK, REST API only).",
+    "type": "module",
+    "scripts": {
+        "build": "tsc -b",
+        "ingest": "tsc && node dist/ingest.js",
+        "start": "tsc && node dist/index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@arakoodev/edgechains.js": "file:../../arakoodev",
+        "dotenv": "^16.4.5"
+    },
+    "devDependencies": {
+        "@types/node": "^20.14.1",
+        "typescript": "^5.6.3"
+    }
+}
